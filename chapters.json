@@ -1,0 +1,69 @@
+{
+  "next": "第五回",
+  "items": [
+    {
+      "id": "c1",
+      "label": "第一回",
+      "title": [
+        "俏愛音巧立無名社",
+        "癡燈兒暗記有期人"
+      ],
+      "file": "chapters/001.md",
+      "extra": false,
+      "version": "7397e342db00"
+    },
+    {
+      "id": "c2",
+      "label": "第二回",
+      "title": [
+        "議社名五美各持己見",
+        "送花箋一人獨動幽情"
+      ],
+      "file": "chapters/002.md",
+      "extra": false,
+      "version": "237aeac47893"
+    },
+    {
+      "id": "c3",
+      "label": "第三回",
+      "title": [
+        "癡愛音暗習無名曲",
+        "冷立希夜授指上功"
+      ],
+      "file": "chapters/003.md",
+      "extra": false,
+      "version": "0c208aff1c43"
+    },
+    {
+      "id": "c4",
+      "label": "第四回",
+      "title": [
+        "護舊句癡燈爭一字",
+        "譜新聲俏婢叩重門"
+      ],
+      "file": "chapters/004.md",
+      "extra": false,
+      "version": "1d4d0ff51db8"
+    },
+    {
+      "id": "c5",
+      "label": "卷外",
+      "title": [
+        "大觀園五景"
+      ],
+      "file": "extras/landscapes.md",
+      "extra": true,
+      "version": "805d8326b03e"
+    },
+    {
+      "id": "c6",
+      "label": "卷外",
+      "title": [
+        "五人判詞"
+      ],
+      "file": "extras/verdicts.md",
+      "extra": true,
+      "version": "a63a734d3bdd"
+    }
+  ]
+}
